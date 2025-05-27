@@ -24,13 +24,13 @@ Please execute the commands in `llm_annotation.ipynb` to generate candidate anno
 
 **Step 3. Distill Candidate Annotations by SLM**
 
-Before training the SLM, we need to conduct data augmentation using back-translation.
+Before training the SLM, please conduct data augmentation using back-translation:
 
 ```shell
 python backtrans.py 
 ```
 
-Then, we can train the SLM model using the following command:
+Then, you can train the SLM model using the following command:
 
 ```shell
 bash slm_run.sh 0 banking 77 train_add_bt
